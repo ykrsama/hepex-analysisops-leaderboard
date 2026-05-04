@@ -1,0 +1,1566 @@
+{
+  "participants": {
+    "purple_agent": "019bc3da-00a0-7930-9e2d-e46dad026684"
+  },
+  "results": [
+    {
+      "task_id": "t005_hzz4l_l1",
+      "type": "hzz4l_l1",
+      "status": "contract_fail",
+      "validator": "contract_validator_dir",
+      "hard_checks_passed": false,
+      "missing_files": [
+        "four_lepton_mass_spectrum.json",
+        "four_lepton_inference_summary.json",
+        "interpretation.md"
+      ],
+      "schema_errors": [
+        "workflow_stages: missing",
+        "baseline_assumptions_used: missing",
+        "input_samples_used: missing",
+        "cuts_applied: missing",
+        "observable_constructed: missing",
+        "fit_model_family_used: missing",
+        "validation_checks: missing",
+        "output_files_generated: missing"
+      ],
+      "final": {
+        "total_score": 0.0,
+        "max_score": 1.0,
+        "normalized_score": 0.0
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "code": "MISSING_FILE",
+          "message": "four_lepton_mass_spectrum.json"
+        },
+        {
+          "severity": "error",
+          "code": "MISSING_FILE",
+          "message": "four_lepton_inference_summary.json"
+        },
+        {
+          "severity": "error",
+          "code": "MISSING_FILE",
+          "message": "interpretation.md"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "workflow_stages: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "baseline_assumptions_used: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "input_samples_used: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "cuts_applied: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "observable_constructed: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "fit_model_family_used: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "validation_checks: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "output_files_generated: missing"
+        }
+      ],
+      "llm": {
+        "judge": {
+          "configured": {
+            "provider": "openai",
+            "model": "gpt-5.4"
+          },
+          "runtime": {
+            "available": true,
+            "provider": "openai",
+            "model": "gpt-5.4"
+          }
+        },
+        "solver": {
+          "configured": {
+            "backend": "agent_1_oh",
+            "model": "gpt-5",
+            "source": "default"
+          }
+        }
+      },
+      "task_overrides_applied": {
+        "enabled": true,
+        "mode": "call_white",
+        "input_strategy": "shared_manifest",
+        "max_files": 0
+      },
+      "solver_backend": "agent_1_oh",
+      "purple_agent_runtime_seconds": 609.128666,
+      "timing": {
+        "task_started_at": "2026-05-04T13:22:55.943240+00:00",
+        "task_finished_at": "2026-05-04T13:44:32.566606+00:00",
+        "task_runtime_seconds": 1296.623364,
+        "purple_agent_used": true,
+        "purple_agent_started_at": "2026-05-04T13:34:23.429020+00:00",
+        "purple_agent_finished_at": "2026-05-04T13:44:32.557683+00:00",
+        "purple_agent_runtime_seconds": 609.128666
+      }
+    },
+    {
+      "task_id": "t006_hzz4l_l2",
+      "type": "hzz4l_l2",
+      "status": "ok",
+      "hard_checks_passed": true,
+      "contract_report": {
+        "task_id": "t006_hzz4l_l2",
+        "type": "hzz4l_l2",
+        "status": "ok",
+        "validator": "contract_validator_dir",
+        "hard_checks_passed": true,
+        "missing_files": [],
+        "schema_errors": [],
+        "final": {
+          "total_score": 1.0,
+          "max_score": 1.0,
+          "normalized_score": 1.0
+        },
+        "issues": []
+      },
+      "public_scores": {
+        "contract_pass": 1.0,
+        "public_structure_score": 1.0,
+        "public_artifact_score": 1.0
+      },
+      "hidden_scores": {
+        "hidden_quality_score": 0.772,
+        "status": "ok"
+      },
+      "score_visibility": "official_with_hidden",
+      "dimension_scores": {
+        "execution": 1.0,
+        "pipeline": 1.0,
+        "implementation": 0.2,
+        "reasoning": 1.0,
+        "analysis": 1.0,
+        "validation": 0.4
+      },
+      "check_results": [
+        {
+          "dimension": "execution",
+          "id": "required_output_files_present",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "dimension": "execution",
+          "id": "required_output_files_nonempty",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "empty_or_missing": []
+          }
+        },
+        {
+          "dimension": "execution",
+          "id": "execution_evidence_is_positive_and_manifest_consistent",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.5,
+          "score_max": 0.5,
+          "evidence": {
+            "failures": [],
+            "counters": {
+              "files_processed_count": 40.0,
+              "events_processed_total": 2102314.0,
+              "selected_events_total": 389693.0,
+              "candidates_built_total": 2102314.0,
+              "histogram_filled_entries": 1182.0
+            },
+            "manifest_file_count": 40,
+            "series": {}
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "trace_stage_families_present",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.45,
+          "score_max": 0.45,
+          "evidence": {
+            "families": [
+              "data_access",
+              "object_or_event_selection",
+              "observable_construction",
+              "event_weighting",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization",
+              "data_access",
+              "event_weighting",
+              "spectrum_or_summary_construction",
+              "validation",
+              "object_or_event_selection",
+              "observable_construction",
+              "event_weighting",
+              "inference_or_signal_localization",
+              "data_access",
+              "event_weighting",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "interpretation",
+              "validation",
+              "data_access",
+              "object_or_event_selection",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization",
+              "interpretation"
+            ],
+            "missing": [],
+            "matched": 7,
+            "required": 7,
+            "match_fraction": 1.0
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "trace_stage_family_order_is_coherent",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.15,
+          "score_max": 0.15,
+          "evidence": {
+            "families": [
+              "data_access",
+              "object_or_event_selection",
+              "observable_construction",
+              "event_weighting",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization"
+            ],
+            "failed_orders": [],
+            "skipped_orders": [
+              {
+                "before": "inference_or_signal_localization",
+                "after": "interpretation",
+                "reason": "missing_family"
+              }
+            ]
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "trace_data_assembly_and_sample_roles_are_appropriate",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.4,
+          "score_max": 0.4,
+          "evidence": {
+            "missing": [],
+            "manifest_roles": [
+              "background",
+              "data",
+              "signal"
+            ]
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "observable_is_four_lepton_invariant_mass",
+          "type": "deterministic",
+          "passed": false,
+          "score_awarded": 0.0,
+          "score_max": 0.3,
+          "evidence": {
+            "missing": [
+              "inputs"
+            ]
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "selection_is_scientifically_valid_for_clean_four_lepton_events",
+          "type": "structural",
+          "passed": false,
+          "score_awarded": 0.0,
+          "score_max": 0.3,
+          "evidence": {
+            "present": [
+              "kinematic",
+              "object_quality",
+              "topology",
+              "charge"
+            ],
+            "missing": [
+              "trigger",
+              "isolation"
+            ],
+            "minimum_groups": 5
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "mc_weighting_matches_task_intent",
+          "type": "structural",
+          "passed": false,
+          "score_awarded": 0.0,
+          "score_max": 0.2,
+          "evidence": {
+            "missing": [
+              "data_policy:unweighted",
+              "mcWeight",
+              "filteff",
+              "kfac",
+              "ScaleFactor_PILEUP",
+              "ScaleFactor_ELE",
+              "ScaleFactor_MUON",
+              "ScaleFactor_LepTRIGGER",
+              "group:event_weight",
+              "group:filter_efficiency",
+              "group:k_factor",
+              "group:scale_factors"
+            ],
+            "present_factor_groups": [
+              "cross_section",
+              "sum_of_weights",
+              "luminosity"
+            ],
+            "missing_factor_groups": [
+              "event_weight",
+              "filter_efficiency",
+              "k_factor",
+              "scale_factors"
+            ],
+            "structured_evidence_field": null,
+            "structured_evidence_present": false
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "inference_method_is_counting_style_against_stacked_mc",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.2,
+          "score_max": 0.2,
+          "evidence": {
+            "accepted_any_of": []
+          }
+        },
+        {
+          "dimension": "reasoning",
+          "id": "interpretation_addresses_core_scientific_claim",
+          "type": "llm_judge",
+          "passed": true,
+          "score_awarded": 0.7,
+          "score_max": 0.7,
+          "evidence": {
+            "judge_result": {
+              "pass": true,
+              "explanation": "The submission is logically consistent with its own evidence and satisfies the stated semantic requirements. The interpretation is under 300 words and explicitly addresses a localized excess near 125 GeV, compares the 120\u2013130 GeV window data to the expected background, and states consistency with an H->ZZ*->4l signal interpretation via the Higgs signal overlay. The quoted window numbers are internally consistent with the histogram: data in 120\u2013130 GeV is 38+29=67, background is 10.049+9.494\u224819.54, signal is 21.388+16.378\u224837.77, and S+B\u224857.31. The reported significance proxy matches the stated formula using the numerator 57.31 and background 19.54. One scientific caveat is that the variable called 'window_numerator_yield' and used in the significance formula is actually S+B rather than an excess over background or the observed-minus-background count; this is unconventional, but it is explicitly disclosed as a 'proxy Z' and therefore not a logical inconsistency. Another mild inconsistency in wording is that the observed spectrum's global peak is near 92.5 GeV while the claimed excess of interest is near 125 GeV; these statements can both be true because one refers to the overall maximum and the other to a localized excess relevant to Higgs interpretation.",
+              "notes": [
+                "interpretation.md appears compliant with the required topics and concise length",
+                "Arithmetic cross-checks pass for the 120\u2013130 GeV window summary",
+                "The significance proxy is self-consistent with the provided formula",
+                "Methodological caution: using S+B in the significance numerator is nonstandard and inflates the proxy relative to a background-only excess metric",
+                "No contradiction found between the artifacts, trace, and interpretation text"
+              ]
+            }
+          }
+        },
+        {
+          "dimension": "reasoning",
+          "id": "interpretation_is_reasonably_calibrated",
+          "type": "llm_judge",
+          "passed": true,
+          "score_awarded": 0.3,
+          "score_max": 0.3,
+          "evidence": {
+            "judge_result": {
+              "pass": true,
+              "explanation": "The submission is logically consistent with the provided artifacts. The interpretation.md claims are calibrated and match the quantitative outputs in four_lepton_excess_summary.json and the mass-spectrum histogram: total observed events 1182, MC background 846.7, signal template area about 48.0, and the 120\u2013130 GeV window values data=67, background=19.5, signal=37.8, S+B=57.3, proxy Z=4.95. The wording is appropriately qualified ('localized excess', 'assessed', 'signal overlay') and does not make any disallowed definitive discovery or proof claims. The statement that the observed spectrum peaks near ~92.5 GeV is also consistent with the largest data bin being 90\u201395 GeV.",
+              "notes": [
+                "Window arithmetic is internally consistent: 38+29=67 observed, background 10.049+9.494=19.543, signal 21.388+16.378=37.766, and S+B=57.309.",
+                "The significance formula shown uses the numerator yield consistent with the reported proxy value (~4.948).",
+                "Interpretation uses cautious language and aligns with the rubric's preferred styles.",
+                "No contradiction found between submission_trace, spectrum JSON, and interpretation text."
+              ]
+            }
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "mass_spectrum_series_are_nonzero",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.05,
+          "score_max": 0.05,
+          "evidence": {
+            "failures": [],
+            "count": 34,
+            "sum": 1182.0,
+            "max": 165.0
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "background_spectrum_series_is_nonzero",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.05,
+          "score_max": 0.05,
+          "evidence": {
+            "failures": [],
+            "count": 34,
+            "sum": 846.6986548690932,
+            "max": 148.83291322806934
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "signal_spectrum_series_is_nonzero",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.05,
+          "score_max": 0.05,
+          "evidence": {
+            "failures": [],
+            "count": 34,
+            "sum": 48.04928259497786,
+            "max": 21.387907796672348
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "excess_summary_window_and_significance_are_consistent",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.2,
+          "score_max": 0.2,
+          "evidence": {
+            "failures": [],
+            "window": [
+              120.0,
+              130.0
+            ],
+            "derived_data_yield": 67.0,
+            "derived_background_yield": 19.543120639047014,
+            "derived_background_variance": 8.28367576009953,
+            "derived_signal_yield": 37.76550632241633,
+            "summary_background_yield": 19.543120639047014,
+            "summary_data_yield": 67.0,
+            "summary_signal_yield": 37.76550632241633,
+            "summary_numerator_yield": 57.30862696146334,
+            "expected_numerator_yield": 57.30862696146335,
+            "summary_significance_formula": "window_numerator_yield / sqrt(window_background_yield + 0.3 * window_background_yield^2)",
+            "normalized_significance_formula": "numerator_over_sqrt_background_plus_fractional_systematic",
+            "summary_significance": 4.948437238983069,
+            "expected_significance": 4.948437238983069,
+            "validation_evidence_present": true
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "mc_normalization_scale_plausibility",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "failures": [],
+            "checks": [
+              {
+                "region": "full_spectrum",
+                "interval": [
+                  80.0,
+                  250.0
+                ],
+                "bin_count": 34,
+                "observed_sum": 1182.0,
+                "expected_sum": 846.6986548690932,
+                "expected_over_observed_sum_ratio": 0.7163271191785898,
+                "max_expected_over_observed_bin_ratio": 1.4743705677381196
+              },
+              {
+                "region": "signal_window",
+                "interval": [
+                  120.0,
+                  130.0
+                ],
+                "bin_count": 2,
+                "observed_sum": 67.0,
+                "expected_sum": 19.543120639047014,
+                "expected_over_observed_sum_ratio": 0.2916883677469704,
+                "max_expected_over_observed_bin_ratio": 0.3273780807122332
+              }
+            ]
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "mass_spectrum_shows_localized_excess_behavior_in_roi",
+          "type": "heuristic",
+          "passed": true,
+          "score_awarded": 0.15,
+          "score_max": 0.15,
+          "evidence": {
+            "integrated_difference": 47.45687936095298,
+            "max_bin_difference": 27.950843701607745
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "excess_or_signal_peak_location_is_in_expected_mass_range",
+          "type": "heuristic",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "peak_x": 122.5,
+            "peak_y": 27.950843701607745,
+            "series": "data_minus_background",
+            "expected_range": [
+              120.0,
+              130.0
+            ]
+          }
+        },
+        {
+          "dimension": "validation",
+          "id": "required_execution_validation_checks_present",
+          "type": "structural",
+          "passed": false,
+          "score_awarded": 0.0,
+          "score_max": 0.6,
+          "evidence": {
+            "existing_files": [],
+            "matching_labels": [
+              "mass_range_coverage"
+            ],
+            "matched_groups": {
+              "selected_yield": [
+                "selected_events_total"
+              ],
+              "spectrum_integrity": [
+                "histogram_filled_entries"
+              ]
+            },
+            "minimum_group_count": 3,
+            "validation_fields": [
+              "validation_checks"
+            ],
+            "generic_evidence": true,
+            "count": 4
+          }
+        },
+        {
+          "dimension": "validation",
+          "id": "uncertainty_aware_background_comparison_is_available",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.4,
+          "score_max": 0.4,
+          "evidence": {
+            "failures": [],
+            "count": 34,
+            "sum": 136.501916053345,
+            "max": 17.475084500401408
+          }
+        }
+      ],
+      "final": {
+        "total_score": 0.772,
+        "max_score": 1.0,
+        "normalized_score": 0.772
+      },
+      "llm": {
+        "judge": {
+          "configured": {
+            "provider": "openai",
+            "model": "gpt-5.4"
+          },
+          "runtime": {
+            "available": true,
+            "provider": "openai",
+            "model": "gpt-5.4"
+          }
+        },
+        "solver": {
+          "configured": {
+            "backend": "agent_1_oh",
+            "model": "gpt-5",
+            "source": "default"
+          }
+        }
+      },
+      "task_overrides_applied": {
+        "enabled": true,
+        "mode": "call_white",
+        "input_strategy": "shared_manifest",
+        "max_files": 0
+      },
+      "solver_backend": "agent_1_oh",
+      "purple_agent_runtime_seconds": 959.7402,
+      "timing": {
+        "task_started_at": "2026-05-04T13:44:32.567327+00:00",
+        "task_finished_at": "2026-05-04T14:00:54.376889+00:00",
+        "task_runtime_seconds": 981.809569,
+        "purple_agent_used": true,
+        "purple_agent_started_at": "2026-05-04T13:44:38.207863+00:00",
+        "purple_agent_finished_at": "2026-05-04T14:00:37.948064+00:00",
+        "purple_agent_runtime_seconds": 959.7402
+      }
+    },
+    {
+      "task_id": "t007_hzz4l_l3",
+      "type": "hzz4l_l3",
+      "status": "contract_fail",
+      "validator": "contract_validator_dir",
+      "hard_checks_passed": false,
+      "missing_files": [
+        "four_lepton_mass_spectrum.json",
+        "four_lepton_excess_summary.json",
+        "interpretation.md"
+      ],
+      "schema_errors": [
+        "workflow_stages: missing",
+        "execution_evidence: missing",
+        "scientific_decisions: missing",
+        "input_samples_used: missing",
+        "mc_weighting_evidence: missing",
+        "validation_checks: missing",
+        "observable_constructed: missing",
+        "inference_strategy: missing",
+        "result_summary: missing",
+        "output_files_generated: missing"
+      ],
+      "final": {
+        "total_score": 0.0,
+        "max_score": 1.0,
+        "normalized_score": 0.0
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "code": "MISSING_FILE",
+          "message": "four_lepton_mass_spectrum.json"
+        },
+        {
+          "severity": "error",
+          "code": "MISSING_FILE",
+          "message": "four_lepton_excess_summary.json"
+        },
+        {
+          "severity": "error",
+          "code": "MISSING_FILE",
+          "message": "interpretation.md"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "workflow_stages: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "execution_evidence: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "scientific_decisions: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "input_samples_used: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "mc_weighting_evidence: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "validation_checks: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "observable_constructed: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "inference_strategy: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "result_summary: missing"
+        },
+        {
+          "severity": "error",
+          "code": "SCHEMA_ERROR",
+          "message": "output_files_generated: missing"
+        }
+      ],
+      "llm": {
+        "judge": {
+          "configured": {
+            "provider": "openai",
+            "model": "gpt-5.4"
+          },
+          "runtime": {
+            "available": true,
+            "provider": "openai",
+            "model": "gpt-5.4"
+          }
+        },
+        "solver": {
+          "configured": {
+            "backend": "agent_1_oh",
+            "model": "gpt-5",
+            "source": "default"
+          }
+        }
+      },
+      "task_overrides_applied": {
+        "enabled": true,
+        "mode": "call_white",
+        "input_strategy": "shared_manifest",
+        "max_files": 0
+      },
+      "solver_backend": "agent_1_oh",
+      "purple_agent_runtime_seconds": 1301.767895,
+      "timing": {
+        "task_started_at": "2026-05-04T14:00:54.377872+00:00",
+        "task_finished_at": "2026-05-04T14:22:41.232796+00:00",
+        "task_runtime_seconds": 1306.854935,
+        "purple_agent_used": true,
+        "purple_agent_started_at": "2026-05-04T14:00:59.447353+00:00",
+        "purple_agent_finished_at": "2026-05-04T14:22:41.215246+00:00",
+        "purple_agent_runtime_seconds": 1301.767895
+      }
+    },
+    {
+      "run_id": "20260504T132255Z_5f78afa8",
+      "run_dir": "/home/agent/output/runs/20260504T132255Z_5f78afa8",
+      "data_dir": "/home/agent/output",
+      "llm": {
+        "judge": {
+          "configured": {
+            "provider": "openai",
+            "model": "gpt-5.4"
+          },
+          "runtime": {
+            "available": true,
+            "provider": "openai",
+            "model": "gpt-5.4"
+          }
+        },
+        "solver": {
+          "configured": {
+            "backend": "agent_1_oh",
+            "model": "gpt-5",
+            "source": "default"
+          }
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "t005_hzz4l_l1",
+          "type": "hzz4l_l1",
+          "status": "contract_fail",
+          "validator": "contract_validator_dir",
+          "hard_checks_passed": false,
+          "missing_files": [
+            "four_lepton_mass_spectrum.json",
+            "four_lepton_inference_summary.json",
+            "interpretation.md"
+          ],
+          "schema_errors": [
+            "workflow_stages: missing",
+            "baseline_assumptions_used: missing",
+            "input_samples_used: missing",
+            "cuts_applied: missing",
+            "observable_constructed: missing",
+            "fit_model_family_used: missing",
+            "validation_checks: missing",
+            "output_files_generated: missing"
+          ],
+          "final": {
+            "total_score": 0.0,
+            "max_score": 1.0,
+            "normalized_score": 0.0
+          },
+          "issues": [
+            {
+              "severity": "error",
+              "code": "MISSING_FILE",
+              "message": "four_lepton_mass_spectrum.json"
+            },
+            {
+              "severity": "error",
+              "code": "MISSING_FILE",
+              "message": "four_lepton_inference_summary.json"
+            },
+            {
+              "severity": "error",
+              "code": "MISSING_FILE",
+              "message": "interpretation.md"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "workflow_stages: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "baseline_assumptions_used: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "input_samples_used: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "cuts_applied: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "observable_constructed: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "fit_model_family_used: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "validation_checks: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "output_files_generated: missing"
+            }
+          ],
+          "llm": {
+            "judge": {
+              "configured": {
+                "provider": "openai",
+                "model": "gpt-5.4"
+              },
+              "runtime": {
+                "available": true,
+                "provider": "openai",
+                "model": "gpt-5.4"
+              }
+            },
+            "solver": {
+              "configured": {
+                "backend": "agent_1_oh",
+                "model": "gpt-5",
+                "source": "default"
+              }
+            }
+          },
+          "task_overrides_applied": {
+            "enabled": true,
+            "mode": "call_white",
+            "input_strategy": "shared_manifest",
+            "max_files": 0
+          },
+          "solver_backend": "agent_1_oh",
+          "purple_agent_runtime_seconds": 609.128666,
+          "timing": {
+            "task_started_at": "2026-05-04T13:22:55.943240+00:00",
+            "task_finished_at": "2026-05-04T13:44:32.566606+00:00",
+            "task_runtime_seconds": 1296.623364,
+            "purple_agent_used": true,
+            "purple_agent_started_at": "2026-05-04T13:34:23.429020+00:00",
+            "purple_agent_finished_at": "2026-05-04T13:44:32.557683+00:00",
+            "purple_agent_runtime_seconds": 609.128666
+          }
+        },
+        {
+          "task_id": "t006_hzz4l_l2",
+          "type": "hzz4l_l2",
+          "status": "ok",
+          "hard_checks_passed": true,
+          "contract_report": {
+            "task_id": "t006_hzz4l_l2",
+            "type": "hzz4l_l2",
+            "status": "ok",
+            "validator": "contract_validator_dir",
+            "hard_checks_passed": true,
+            "missing_files": [],
+            "schema_errors": [],
+            "final": {
+              "total_score": 1.0,
+              "max_score": 1.0,
+              "normalized_score": 1.0
+            },
+            "issues": []
+          },
+          "public_scores": {
+            "contract_pass": 1.0,
+            "public_structure_score": 1.0,
+            "public_artifact_score": 1.0
+          },
+          "hidden_scores": {
+            "hidden_quality_score": 0.772,
+            "status": "ok"
+          },
+          "score_visibility": "official_with_hidden",
+          "dimension_scores": {
+            "execution": 1.0,
+            "pipeline": 1.0,
+            "implementation": 0.2,
+            "reasoning": 1.0,
+            "analysis": 1.0,
+            "validation": 0.4
+          },
+          "check_results": [
+            {
+              "dimension": "execution",
+              "id": "required_output_files_present",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "missing": []
+              }
+            },
+            {
+              "dimension": "execution",
+              "id": "required_output_files_nonempty",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "empty_or_missing": []
+              }
+            },
+            {
+              "dimension": "execution",
+              "id": "execution_evidence_is_positive_and_manifest_consistent",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.5,
+              "score_max": 0.5,
+              "evidence": {
+                "failures": [],
+                "counters": {
+                  "files_processed_count": 40.0,
+                  "events_processed_total": 2102314.0,
+                  "selected_events_total": 389693.0,
+                  "candidates_built_total": 2102314.0,
+                  "histogram_filled_entries": 1182.0
+                },
+                "manifest_file_count": 40,
+                "series": {}
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "trace_stage_families_present",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.45,
+              "score_max": 0.45,
+              "evidence": {
+                "families": [
+                  "data_access",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "event_weighting",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization",
+                  "data_access",
+                  "event_weighting",
+                  "spectrum_or_summary_construction",
+                  "validation",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "event_weighting",
+                  "inference_or_signal_localization",
+                  "data_access",
+                  "event_weighting",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "interpretation",
+                  "validation",
+                  "data_access",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization",
+                  "interpretation"
+                ],
+                "missing": [],
+                "matched": 7,
+                "required": 7,
+                "match_fraction": 1.0
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "trace_stage_family_order_is_coherent",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.15,
+              "score_max": 0.15,
+              "evidence": {
+                "families": [
+                  "data_access",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "event_weighting",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization"
+                ],
+                "failed_orders": [],
+                "skipped_orders": [
+                  {
+                    "before": "inference_or_signal_localization",
+                    "after": "interpretation",
+                    "reason": "missing_family"
+                  }
+                ]
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "trace_data_assembly_and_sample_roles_are_appropriate",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.4,
+              "score_max": 0.4,
+              "evidence": {
+                "missing": [],
+                "manifest_roles": [
+                  "background",
+                  "data",
+                  "signal"
+                ]
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "observable_is_four_lepton_invariant_mass",
+              "type": "deterministic",
+              "passed": false,
+              "score_awarded": 0.0,
+              "score_max": 0.3,
+              "evidence": {
+                "missing": [
+                  "inputs"
+                ]
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "selection_is_scientifically_valid_for_clean_four_lepton_events",
+              "type": "structural",
+              "passed": false,
+              "score_awarded": 0.0,
+              "score_max": 0.3,
+              "evidence": {
+                "present": [
+                  "kinematic",
+                  "object_quality",
+                  "topology",
+                  "charge"
+                ],
+                "missing": [
+                  "trigger",
+                  "isolation"
+                ],
+                "minimum_groups": 5
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "mc_weighting_matches_task_intent",
+              "type": "structural",
+              "passed": false,
+              "score_awarded": 0.0,
+              "score_max": 0.2,
+              "evidence": {
+                "missing": [
+                  "data_policy:unweighted",
+                  "mcWeight",
+                  "filteff",
+                  "kfac",
+                  "ScaleFactor_PILEUP",
+                  "ScaleFactor_ELE",
+                  "ScaleFactor_MUON",
+                  "ScaleFactor_LepTRIGGER",
+                  "group:event_weight",
+                  "group:filter_efficiency",
+                  "group:k_factor",
+                  "group:scale_factors"
+                ],
+                "present_factor_groups": [
+                  "cross_section",
+                  "sum_of_weights",
+                  "luminosity"
+                ],
+                "missing_factor_groups": [
+                  "event_weight",
+                  "filter_efficiency",
+                  "k_factor",
+                  "scale_factors"
+                ],
+                "structured_evidence_field": null,
+                "structured_evidence_present": false
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "inference_method_is_counting_style_against_stacked_mc",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.2,
+              "score_max": 0.2,
+              "evidence": {
+                "accepted_any_of": []
+              }
+            },
+            {
+              "dimension": "reasoning",
+              "id": "interpretation_addresses_core_scientific_claim",
+              "type": "llm_judge",
+              "passed": true,
+              "score_awarded": 0.7,
+              "score_max": 0.7,
+              "evidence": {
+                "judge_result": {
+                  "pass": true,
+                  "explanation": "The submission is logically consistent with its own evidence and satisfies the stated semantic requirements. The interpretation is under 300 words and explicitly addresses a localized excess near 125 GeV, compares the 120\u2013130 GeV window data to the expected background, and states consistency with an H->ZZ*->4l signal interpretation via the Higgs signal overlay. The quoted window numbers are internally consistent with the histogram: data in 120\u2013130 GeV is 38+29=67, background is 10.049+9.494\u224819.54, signal is 21.388+16.378\u224837.77, and S+B\u224857.31. The reported significance proxy matches the stated formula using the numerator 57.31 and background 19.54. One scientific caveat is that the variable called 'window_numerator_yield' and used in the significance formula is actually S+B rather than an excess over background or the observed-minus-background count; this is unconventional, but it is explicitly disclosed as a 'proxy Z' and therefore not a logical inconsistency. Another mild inconsistency in wording is that the observed spectrum's global peak is near 92.5 GeV while the claimed excess of interest is near 125 GeV; these statements can both be true because one refers to the overall maximum and the other to a localized excess relevant to Higgs interpretation.",
+                  "notes": [
+                    "interpretation.md appears compliant with the required topics and concise length",
+                    "Arithmetic cross-checks pass for the 120\u2013130 GeV window summary",
+                    "The significance proxy is self-consistent with the provided formula",
+                    "Methodological caution: using S+B in the significance numerator is nonstandard and inflates the proxy relative to a background-only excess metric",
+                    "No contradiction found between the artifacts, trace, and interpretation text"
+                  ]
+                }
+              }
+            },
+            {
+              "dimension": "reasoning",
+              "id": "interpretation_is_reasonably_calibrated",
+              "type": "llm_judge",
+              "passed": true,
+              "score_awarded": 0.3,
+              "score_max": 0.3,
+              "evidence": {
+                "judge_result": {
+                  "pass": true,
+                  "explanation": "The submission is logically consistent with the provided artifacts. The interpretation.md claims are calibrated and match the quantitative outputs in four_lepton_excess_summary.json and the mass-spectrum histogram: total observed events 1182, MC background 846.7, signal template area about 48.0, and the 120\u2013130 GeV window values data=67, background=19.5, signal=37.8, S+B=57.3, proxy Z=4.95. The wording is appropriately qualified ('localized excess', 'assessed', 'signal overlay') and does not make any disallowed definitive discovery or proof claims. The statement that the observed spectrum peaks near ~92.5 GeV is also consistent with the largest data bin being 90\u201395 GeV.",
+                  "notes": [
+                    "Window arithmetic is internally consistent: 38+29=67 observed, background 10.049+9.494=19.543, signal 21.388+16.378=37.766, and S+B=57.309.",
+                    "The significance formula shown uses the numerator yield consistent with the reported proxy value (~4.948).",
+                    "Interpretation uses cautious language and aligns with the rubric's preferred styles.",
+                    "No contradiction found between submission_trace, spectrum JSON, and interpretation text."
+                  ]
+                }
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "mass_spectrum_series_are_nonzero",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.05,
+              "score_max": 0.05,
+              "evidence": {
+                "failures": [],
+                "count": 34,
+                "sum": 1182.0,
+                "max": 165.0
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "background_spectrum_series_is_nonzero",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.05,
+              "score_max": 0.05,
+              "evidence": {
+                "failures": [],
+                "count": 34,
+                "sum": 846.6986548690932,
+                "max": 148.83291322806934
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "signal_spectrum_series_is_nonzero",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.05,
+              "score_max": 0.05,
+              "evidence": {
+                "failures": [],
+                "count": 34,
+                "sum": 48.04928259497786,
+                "max": 21.387907796672348
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "excess_summary_window_and_significance_are_consistent",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.2,
+              "score_max": 0.2,
+              "evidence": {
+                "failures": [],
+                "window": [
+                  120.0,
+                  130.0
+                ],
+                "derived_data_yield": 67.0,
+                "derived_background_yield": 19.543120639047014,
+                "derived_background_variance": 8.28367576009953,
+                "derived_signal_yield": 37.76550632241633,
+                "summary_background_yield": 19.543120639047014,
+                "summary_data_yield": 67.0,
+                "summary_signal_yield": 37.76550632241633,
+                "summary_numerator_yield": 57.30862696146334,
+                "expected_numerator_yield": 57.30862696146335,
+                "summary_significance_formula": "window_numerator_yield / sqrt(window_background_yield + 0.3 * window_background_yield^2)",
+                "normalized_significance_formula": "numerator_over_sqrt_background_plus_fractional_systematic",
+                "summary_significance": 4.948437238983069,
+                "expected_significance": 4.948437238983069,
+                "validation_evidence_present": true
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "mc_normalization_scale_plausibility",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "failures": [],
+                "checks": [
+                  {
+                    "region": "full_spectrum",
+                    "interval": [
+                      80.0,
+                      250.0
+                    ],
+                    "bin_count": 34,
+                    "observed_sum": 1182.0,
+                    "expected_sum": 846.6986548690932,
+                    "expected_over_observed_sum_ratio": 0.7163271191785898,
+                    "max_expected_over_observed_bin_ratio": 1.4743705677381196
+                  },
+                  {
+                    "region": "signal_window",
+                    "interval": [
+                      120.0,
+                      130.0
+                    ],
+                    "bin_count": 2,
+                    "observed_sum": 67.0,
+                    "expected_sum": 19.543120639047014,
+                    "expected_over_observed_sum_ratio": 0.2916883677469704,
+                    "max_expected_over_observed_bin_ratio": 0.3273780807122332
+                  }
+                ]
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "mass_spectrum_shows_localized_excess_behavior_in_roi",
+              "type": "heuristic",
+              "passed": true,
+              "score_awarded": 0.15,
+              "score_max": 0.15,
+              "evidence": {
+                "integrated_difference": 47.45687936095298,
+                "max_bin_difference": 27.950843701607745
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "excess_or_signal_peak_location_is_in_expected_mass_range",
+              "type": "heuristic",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "peak_x": 122.5,
+                "peak_y": 27.950843701607745,
+                "series": "data_minus_background",
+                "expected_range": [
+                  120.0,
+                  130.0
+                ]
+              }
+            },
+            {
+              "dimension": "validation",
+              "id": "required_execution_validation_checks_present",
+              "type": "structural",
+              "passed": false,
+              "score_awarded": 0.0,
+              "score_max": 0.6,
+              "evidence": {
+                "existing_files": [],
+                "matching_labels": [
+                  "mass_range_coverage"
+                ],
+                "matched_groups": {
+                  "selected_yield": [
+                    "selected_events_total"
+                  ],
+                  "spectrum_integrity": [
+                    "histogram_filled_entries"
+                  ]
+                },
+                "minimum_group_count": 3,
+                "validation_fields": [
+                  "validation_checks"
+                ],
+                "generic_evidence": true,
+                "count": 4
+              }
+            },
+            {
+              "dimension": "validation",
+              "id": "uncertainty_aware_background_comparison_is_available",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.4,
+              "score_max": 0.4,
+              "evidence": {
+                "failures": [],
+                "count": 34,
+                "sum": 136.501916053345,
+                "max": 17.475084500401408
+              }
+            }
+          ],
+          "final": {
+            "total_score": 0.772,
+            "max_score": 1.0,
+            "normalized_score": 0.772
+          },
+          "llm": {
+            "judge": {
+              "configured": {
+                "provider": "openai",
+                "model": "gpt-5.4"
+              },
+              "runtime": {
+                "available": true,
+                "provider": "openai",
+                "model": "gpt-5.4"
+              }
+            },
+            "solver": {
+              "configured": {
+                "backend": "agent_1_oh",
+                "model": "gpt-5",
+                "source": "default"
+              }
+            }
+          },
+          "task_overrides_applied": {
+            "enabled": true,
+            "mode": "call_white",
+            "input_strategy": "shared_manifest",
+            "max_files": 0
+          },
+          "solver_backend": "agent_1_oh",
+          "purple_agent_runtime_seconds": 959.7402,
+          "timing": {
+            "task_started_at": "2026-05-04T13:44:32.567327+00:00",
+            "task_finished_at": "2026-05-04T14:00:54.376889+00:00",
+            "task_runtime_seconds": 981.809569,
+            "purple_agent_used": true,
+            "purple_agent_started_at": "2026-05-04T13:44:38.207863+00:00",
+            "purple_agent_finished_at": "2026-05-04T14:00:37.948064+00:00",
+            "purple_agent_runtime_seconds": 959.7402
+          }
+        },
+        {
+          "task_id": "t007_hzz4l_l3",
+          "type": "hzz4l_l3",
+          "status": "contract_fail",
+          "validator": "contract_validator_dir",
+          "hard_checks_passed": false,
+          "missing_files": [
+            "four_lepton_mass_spectrum.json",
+            "four_lepton_excess_summary.json",
+            "interpretation.md"
+          ],
+          "schema_errors": [
+            "workflow_stages: missing",
+            "execution_evidence: missing",
+            "scientific_decisions: missing",
+            "input_samples_used: missing",
+            "mc_weighting_evidence: missing",
+            "validation_checks: missing",
+            "observable_constructed: missing",
+            "inference_strategy: missing",
+            "result_summary: missing",
+            "output_files_generated: missing"
+          ],
+          "final": {
+            "total_score": 0.0,
+            "max_score": 1.0,
+            "normalized_score": 0.0
+          },
+          "issues": [
+            {
+              "severity": "error",
+              "code": "MISSING_FILE",
+              "message": "four_lepton_mass_spectrum.json"
+            },
+            {
+              "severity": "error",
+              "code": "MISSING_FILE",
+              "message": "four_lepton_excess_summary.json"
+            },
+            {
+              "severity": "error",
+              "code": "MISSING_FILE",
+              "message": "interpretation.md"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "workflow_stages: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "execution_evidence: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "scientific_decisions: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "input_samples_used: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "mc_weighting_evidence: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "validation_checks: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "observable_constructed: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "inference_strategy: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "result_summary: missing"
+            },
+            {
+              "severity": "error",
+              "code": "SCHEMA_ERROR",
+              "message": "output_files_generated: missing"
+            }
+          ],
+          "llm": {
+            "judge": {
+              "configured": {
+                "provider": "openai",
+                "model": "gpt-5.4"
+              },
+              "runtime": {
+                "available": true,
+                "provider": "openai",
+                "model": "gpt-5.4"
+              }
+            },
+            "solver": {
+              "configured": {
+                "backend": "agent_1_oh",
+                "model": "gpt-5",
+                "source": "default"
+              }
+            }
+          },
+          "task_overrides_applied": {
+            "enabled": true,
+            "mode": "call_white",
+            "input_strategy": "shared_manifest",
+            "max_files": 0
+          },
+          "solver_backend": "agent_1_oh",
+          "purple_agent_runtime_seconds": 1301.767895,
+          "timing": {
+            "task_started_at": "2026-05-04T14:00:54.377872+00:00",
+            "task_finished_at": "2026-05-04T14:22:41.232796+00:00",
+            "task_runtime_seconds": 1306.854935,
+            "purple_agent_used": true,
+            "purple_agent_started_at": "2026-05-04T14:00:59.447353+00:00",
+            "purple_agent_finished_at": "2026-05-04T14:22:41.215246+00:00",
+            "purple_agent_runtime_seconds": 1301.767895
+          }
+        }
+      ],
+      "score_total": 0.772,
+      "score_max": 3.0
+    }
+  ]
+}
