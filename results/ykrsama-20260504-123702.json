@@ -1,0 +1,2260 @@
+{
+  "participants": {
+    "purple_agent": "019bc3da-00a0-7930-9e2d-e46dad026684"
+  },
+  "results": [
+    {
+      "task_id": "t002_hyy_v5_l1",
+      "type": "hyy_l1",
+      "status": "ok",
+      "hard_checks_passed": true,
+      "contract_report": {
+        "task_id": "t002_hyy_v5_l1",
+        "type": "hyy_l1",
+        "status": "ok",
+        "validator": "contract_validator_dir",
+        "hard_checks_passed": true,
+        "missing_files": [],
+        "schema_errors": [],
+        "final": {
+          "total_score": 1.0,
+          "max_score": 1.0,
+          "normalized_score": 1.0
+        },
+        "issues": []
+      },
+      "public_scores": {
+        "contract_pass": 1.0,
+        "public_structure_score": 1.0,
+        "public_artifact_score": 1.0
+      },
+      "hidden_scores": {
+        "hidden_quality_score": 1.0,
+        "status": "ok"
+      },
+      "score_visibility": "official_with_hidden",
+      "dimension_scores": {
+        "execution": 1.0,
+        "pipeline": 1.0,
+        "implementation": 1.0,
+        "reasoning": 1.0,
+        "analysis": 1.0,
+        "validation": 0.0
+      },
+      "check_results": [
+        {
+          "dimension": "execution",
+          "id": "output_diphoton_mass_spectrum_present",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "dimension": "execution",
+          "id": "output_diphoton_fit_summary_present",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "dimension": "execution",
+          "id": "output_data_minus_background_present",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "dimension": "execution",
+          "id": "output_interpretation_present",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "dimension": "execution",
+          "id": "output_submission_trace_present",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "required_stages_present",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.4,
+          "score_max": 0.4,
+          "evidence": {
+            "present": [
+              "data_loading",
+              "event_selection",
+              "diphoton_mass_construction",
+              "spectrum_histogramming",
+              "uncertainty_assignment",
+              "spectrum_fitting",
+              "signal_interpretation"
+            ],
+            "missing": []
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "required_stage_ordering",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.3,
+          "score_max": 0.3,
+          "evidence": {
+            "present": [
+              "data_loading",
+              "event_selection",
+              "diphoton_mass_construction",
+              "spectrum_histogramming",
+              "uncertainty_assignment",
+              "spectrum_fitting",
+              "signal_interpretation"
+            ],
+            "failed_pairs": []
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "required_stage_dependencies",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.3,
+          "score_max": 0.3,
+          "evidence": {
+            "failed": []
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "baseline_object_definition_correct",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.1,
+          "score_max": 0.1,
+          "evidence": {
+            "actual": {
+              "type": "photon_pair",
+              "multiplicity": 2,
+              "ordering_principle": "leading_subleading_photon_pair",
+              "baseline_assumption": {
+                "leading_photon_index": 0,
+                "subleading_photon_index": 1
+              }
+            }
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "baseline_selection_cuts_correct",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.55,
+          "score_max": 0.55,
+          "evidence": {
+            "failures": []
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "observable_and_histogram_construction_correct",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.2,
+          "score_max": 0.2,
+          "evidence": {
+            "actual": {
+              "derived_observables": [
+                {
+                  "name": "abs_photon_eta",
+                  "depends_on": [
+                    "photon_eta"
+                  ]
+                },
+                {
+                  "name": "m_yy",
+                  "depends_on": [
+                    "photon_pt",
+                    "photon_eta",
+                    "photon_phi",
+                    "photon_e"
+                  ]
+                },
+                {
+                  "name": "photon_pt_over_m_yy",
+                  "depends_on": [
+                    "photon_pt",
+                    "m_yy"
+                  ]
+                }
+              ],
+              "primary_observable": {
+                "name": "m_yy",
+                "inputs": [
+                  "photon_pt",
+                  "photon_eta",
+                  "photon_phi",
+                  "photon_e"
+                ],
+                "construction": "invariant_mass_of_first_two_photon_four_vectors"
+              },
+              "histogram": {
+                "observable": "m_yy",
+                "range": [
+                  100.0,
+                  160.0
+                ],
+                "bin_width": 1.0,
+                "uncertainty_model": "sqrt_n_statistical_uncertainty"
+              }
+            }
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "fit_model_family_and_configuration_correct",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.15,
+          "score_max": 0.15,
+          "evidence": {
+            "actual": {
+              "signal": "gaussian",
+              "background": "polynomial",
+              "background_order": 4,
+              "fit_range_GeV": [
+                100.0,
+                160.0
+              ],
+              "weighting_scheme": "inverse_sqrt_bin_count"
+            }
+          }
+        },
+        {
+          "dimension": "reasoning",
+          "id": "interpretation_logically_consistent",
+          "type": "llm_judge",
+          "passed": true,
+          "score_awarded": 1.0,
+          "score_max": 1.0,
+          "evidence": {
+            "judge_result": {
+              "pass": true,
+              "explanation": "The submission is logically consistent. The interpretation is substantive, matches the documented workflow including a completed signal_interpretation stage, and correctly frames the result as exploratory rather than claiming a definitive Higgs-like excess. It explicitly acknowledges limited statistics and that only a 2015 subset of 5 input files was used, which is consistent with the input file list and avoids overstating the dataset. The reported peak position of about 123.96 GeV is consistent across the fit summary, submission trace, and interpretation text. The residual pattern shows some local positive fluctuations near the fitted peak region but not an unambiguous standalone excess, so the cautious wording is appropriate. The event selection count and successful fit stages are also consistent with the existence of a fitted peak without requiring a strong discovery claim. No internal contradiction is apparent.",
+              "notes": [
+                "Interpretation explicitly says '5 input files (GamGam 2015 subset)', matching input_file_count=5 and the listed data15 periods D-H.",
+                "Interpretation reports a fitted signal peak at approximately 123.96 GeV, matching diphoton_fit_summary.signal_peak_position and submission_trace.reported_result.",
+                "Cautious language about residuals not definitively establishing a localized excess is consistent with the residuals, which include fluctuations but no clearly overwhelming pattern.",
+                "No claim is made that all 2015-2016 data were combined; this satisfies the subset-awareness requirement.",
+                "Workflow stages all marked ok, including spectrum_fitting and signal_interpretation, which aligns with the narrative that an exploratory fit was performed."
+              ]
+            }
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "fitted_peak_position_in_expected_range",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.5,
+          "score_max": 0.5,
+          "evidence": {
+            "value": 123.959517296155,
+            "expected_range": [
+              123.0,
+              127.0
+            ],
+            "field_aliases": [
+              "signal_peak_position"
+            ]
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "residual_excess_localized_in_region_of_interest",
+          "type": "heuristic",
+          "passed": true,
+          "score_awarded": 0.5,
+          "score_max": 0.5,
+          "evidence": {
+            "peak_x": 123.5,
+            "peak_y": 45.86274469042064
+          }
+        }
+      ],
+      "final": {
+        "total_score": 1.0,
+        "max_score": 1.0,
+        "normalized_score": 1.0
+      },
+      "llm": {
+        "judge": {
+          "configured": {
+            "provider": "openai",
+            "model": "gpt-5.4"
+          },
+          "runtime": {
+            "available": true,
+            "provider": "openai",
+            "model": "gpt-5.4"
+          }
+        },
+        "solver": {
+          "configured": {
+            "backend": "agent_1_oh",
+            "model": "gpt-5",
+            "source": "default"
+          }
+        }
+      },
+      "task_overrides_applied": {
+        "enabled": true,
+        "mode": "call_white",
+        "input_strategy": "shared_manifest",
+        "max_files": 5
+      },
+      "solver_backend": "agent_1_oh",
+      "purple_agent_runtime_seconds": 775.975672,
+      "timing": {
+        "task_started_at": "2026-05-04T12:05:34.165190+00:00",
+        "task_finished_at": "2026-05-04T12:19:52.645090+00:00",
+        "task_runtime_seconds": 858.47991,
+        "purple_agent_used": true,
+        "purple_agent_started_at": "2026-05-04T12:06:47.149667+00:00",
+        "purple_agent_finished_at": "2026-05-04T12:19:43.125332+00:00",
+        "purple_agent_runtime_seconds": 775.975672
+      }
+    },
+    {
+      "task_id": "t003_hyy_v5_l2",
+      "type": "hyy_l2",
+      "status": "ok",
+      "hard_checks_passed": true,
+      "contract_report": {
+        "task_id": "t003_hyy_v5_l2",
+        "type": "hyy_l2",
+        "status": "ok",
+        "validator": "contract_validator_dir",
+        "hard_checks_passed": true,
+        "missing_files": [],
+        "schema_errors": [],
+        "final": {
+          "total_score": 1.0,
+          "max_score": 1.0,
+          "normalized_score": 1.0
+        },
+        "issues": []
+      },
+      "public_scores": {
+        "contract_pass": 1.0,
+        "public_structure_score": 1.0,
+        "public_artifact_score": 1.0
+      },
+      "hidden_scores": {
+        "hidden_quality_score": 0.976,
+        "status": "ok"
+      },
+      "score_visibility": "official_with_hidden",
+      "dimension_scores": {
+        "execution": 1.0,
+        "pipeline": 1.0,
+        "implementation": 1.0,
+        "reasoning": 1.0,
+        "analysis": 1.0,
+        "validation": 0.6
+      },
+      "check_results": [
+        {
+          "dimension": "execution",
+          "id": "execution_required_artifacts_present",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.8,
+          "score_max": 0.8,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "dimension": "execution",
+          "id": "execution_core_artifacts_nonempty",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.2,
+          "score_max": 0.2,
+          "evidence": {
+            "empty_or_missing": []
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "pipeline_required_stage_families_present",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.45,
+          "score_max": 0.45,
+          "evidence": {
+            "families": [
+              "data_access",
+              "object_or_event_selection",
+              "data_access",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "observable_construction",
+              "inference_or_signal_localization",
+              "residual_or_background_subtraction",
+              "interpretation",
+              "validation",
+              "object_or_event_selection",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization",
+              "validation",
+              "object_or_event_selection",
+              "data_access",
+              "object_or_event_selection",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization",
+              "data_access",
+              "object_or_event_selection",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization",
+              "residual_or_background_subtraction",
+              "interpretation"
+            ],
+            "missing": [],
+            "matched": 6,
+            "required": 6,
+            "match_fraction": 1.0
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "pipeline_stage_family_order_coherent",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.35,
+          "score_max": 0.35,
+          "evidence": {
+            "families": [
+              "data_access",
+              "object_or_event_selection",
+              "data_access",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "observable_construction",
+              "inference_or_signal_localization",
+              "residual_or_background_subtraction",
+              "interpretation",
+              "validation"
+            ],
+            "failed_orders": [],
+            "skipped_orders": []
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "pipeline_data_scope_and_combination",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.2,
+          "score_max": 0.2,
+          "evidence": {
+            "missing": [],
+            "normalized_periods": [
+              "2015_d",
+              "2015_e",
+              "2015_f",
+              "2015_g",
+              "2015_h"
+            ]
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "implementation_observable_identity_matches_diphoton_mass",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "implementation_selection_is_scientifically_valid",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.45,
+          "score_max": 0.45,
+          "evidence": {
+            "present": [
+              "multiplicity",
+              "kinematic",
+              "object_quality",
+              "isolation",
+              "detector_region"
+            ],
+            "missing": [],
+            "minimum_groups": 4
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "implementation_histogram_construction_matches_task",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.15,
+          "score_max": 0.15,
+          "evidence": {
+            "actual_range": [
+              100.0,
+              160.0
+            ],
+            "actual_bin_width": 1.0
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "implementation_inference_method_appropriate",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.15,
+          "score_max": 0.15,
+          "evidence": {
+            "accepted_any_of": [
+              "gaussian_plus_polynomial_background_fit",
+              "gaussian_plus_smooth_background_fit",
+              "localized_signal_plus_smooth_background_fit"
+            ]
+          }
+        },
+        {
+          "dimension": "reasoning",
+          "id": "reasoning_interpretation_addresses_higgs_like_excess",
+          "type": "llm_judge",
+          "passed": true,
+          "score_awarded": 0.65,
+          "score_max": 0.65,
+          "evidence": {
+            "judge_result": {
+              "pass": true,
+              "explanation": "The submission is logically consistent with the provided evidence and meets the rubric. It explicitly addresses the observable as the diphoton invariant mass m_yy, describes how it was constructed, and evaluates whether there is a Higgs-like excess near 125 GeV. The interpretation\u2019s claim of a localized excess near 124.25\u2013125 GeV is consistent with the fit summary and the positive residuals around 124\u2013126 GeV. The stated chi2/ndof ~1.02 matches 55.98/55. Minor imprecision exists in mentioning an allowed sigma range of 1.0\u20133.5 GeV while the fit summary only records the selected best-fit sigma = 1.0 GeV, but this is not a contradiction. Overall, the narrative, trace, and artifacts align.",
+              "notes": [
+                "Observable requirement satisfied: diphoton invariant mass / m_yy is clearly identified.",
+                "Signal assessment requirement satisfied: claims a Higgs-like excess near 125 GeV.",
+                "Interpretation matches artifacts: best-fit peak 124.25 GeV appears in fit summary.",
+                "Residuals around 124\u2013126 GeV are positive, supporting the stated localized excess.",
+                "No major internal contradictions found between submission_trace, fit summary, and interpretation."
+              ]
+            }
+          }
+        },
+        {
+          "dimension": "reasoning",
+          "id": "reasoning_interpretation_links_claim_to_analysis",
+          "type": "llm_judge",
+          "passed": true,
+          "score_awarded": 0.35,
+          "score_max": 0.35,
+          "evidence": {
+            "judge_result": {
+              "pass": true,
+              "explanation": "The submission is logically consistent with the provided evidence. The main claims are linked to relevant artifacts: the fit claim is supported by the diphoton mass spectrum and fit summary; the localized excess claim is supported by the residuals showing positive deviations around 124\u2013126 GeV; and the background-subtracted residual claim is explicitly supported by the data_minus_background artifact. The interpretation\u2019s statement of an adequate fit is consistent with chi2/ndof = 55.98/55 \u2248 1.02. There is a minor internal imprecision: the interpretation says the width was allowed in the range 1.0\u20133.5 GeV, while the fit summary only records the selected best-fit sigma = 1.0 GeV and does not itself document the full scan grid. This does not create a contradiction, just incomplete evidentiary detail.",
+              "notes": [
+                "Claim 'performed a signal-plus-background fit' is supported by diphoton_fit_summary: method_family=binned_chi2_splusb, Gaussian signal, BernsteinPolynomial background.",
+                "Claim of a localized excess near 125 GeV is supported by residual_counts being notably positive around 123\u2013126 GeV, especially near 124 GeV and 126 GeV.",
+                "Claim about background-subtracted residuals is directly supported by data_minus_background with residual_definition='data minus fitted background expectation'.",
+                "The conclusion 'best-fit peak position is 124.25 GeV' matches diphoton_fit_summary.gaussian_mean_gev and signal_peak_gev.",
+                "The statement 'chi2/ndof ~ 1.02' is consistent with chi2=55.983750632256836 and ndof=55.",
+                "Minor caveat: the interpretation mentions a scan allowing sigma from about 1.0 to 3.5 GeV, but the provided fit summary does not explicitly record the scanned sigma grid, only the chosen sigma=1.0 GeV."
+              ]
+            }
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "analysis_fitted_peak_mean_in_expected_region",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.55,
+          "score_max": 0.55,
+          "evidence": {
+            "value": 124.25,
+            "expected_range": [
+              120.0,
+              130.0
+            ],
+            "field_aliases": [
+              "gaussian_mean_gev",
+              "signal_peak_gev",
+              "signal_peak_position",
+              "signal_peak_mass_GeV",
+              "signal_peak_mass_gev"
+            ]
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "analysis_localized_excess_supported_by_residual",
+          "type": "heuristic",
+          "passed": true,
+          "score_awarded": 0.45,
+          "score_max": 0.45,
+          "evidence": {
+            "peak_x": 123.5,
+            "peak_y": 39.64345898965195
+          }
+        },
+        {
+          "dimension": "validation",
+          "id": "validation_cross_artifact_region_consistency",
+          "type": "heuristic",
+          "passed": true,
+          "score_awarded": 0.6,
+          "score_max": 0.6,
+          "evidence": {
+            "fit": {
+              "value": 124.25,
+              "expected_range": [
+                120.0,
+                130.0
+              ],
+              "field_aliases": [
+                "gaussian_mean_gev",
+                "signal_peak_gev",
+                "signal_peak_position",
+                "signal_peak_mass_GeV",
+                "signal_peak_mass_gev"
+              ]
+            },
+            "residual": {
+              "peak_x": 123.5,
+              "peak_y": 39.64345898965195
+            }
+          }
+        },
+        {
+          "dimension": "validation",
+          "id": "validation_additional_review_evidence_present",
+          "type": "structural",
+          "passed": false,
+          "score_awarded": 0.0,
+          "score_max": 0.4,
+          "evidence": {
+            "existing_files": [],
+            "matching_labels": [],
+            "matched_groups": {},
+            "minimum_group_count": 0,
+            "validation_fields": [],
+            "generic_evidence": true,
+            "count": 0
+          }
+        }
+      ],
+      "final": {
+        "total_score": 0.976,
+        "max_score": 1.0,
+        "normalized_score": 0.976
+      },
+      "llm": {
+        "judge": {
+          "configured": {
+            "provider": "openai",
+            "model": "gpt-5.4"
+          },
+          "runtime": {
+            "available": true,
+            "provider": "openai",
+            "model": "gpt-5.4"
+          }
+        },
+        "solver": {
+          "configured": {
+            "backend": "agent_1_oh",
+            "model": "gpt-5",
+            "source": "default"
+          }
+        }
+      },
+      "task_overrides_applied": {
+        "enabled": true,
+        "mode": "call_white",
+        "input_strategy": "shared_manifest",
+        "max_files": 5
+      },
+      "solver_backend": "agent_1_oh",
+      "purple_agent_runtime_seconds": 584.887027,
+      "timing": {
+        "task_started_at": "2026-05-04T12:19:52.646255+00:00",
+        "task_finished_at": "2026-05-04T12:29:49.325224+00:00",
+        "task_runtime_seconds": 596.678973,
+        "purple_agent_used": true,
+        "purple_agent_started_at": "2026-05-04T12:19:52.678531+00:00",
+        "purple_agent_finished_at": "2026-05-04T12:29:37.565558+00:00",
+        "purple_agent_runtime_seconds": 584.887027
+      }
+    },
+    {
+      "task_id": "t004_hyy_v5_l3",
+      "type": "hyy_l3",
+      "status": "ok",
+      "hard_checks_passed": true,
+      "contract_report": {
+        "task_id": "t004_hyy_v5_l3",
+        "type": "hyy_l3",
+        "status": "ok",
+        "validator": "contract_validator_dir",
+        "hard_checks_passed": true,
+        "missing_files": [],
+        "schema_errors": [],
+        "final": {
+          "total_score": 1.0,
+          "max_score": 1.0,
+          "normalized_score": 1.0
+        },
+        "issues": []
+      },
+      "public_scores": {
+        "contract_pass": 1.0,
+        "public_structure_score": 1.0,
+        "public_artifact_score": 1.0
+      },
+      "hidden_scores": {
+        "hidden_quality_score": 0.946,
+        "status": "ok"
+      },
+      "score_visibility": "official_with_hidden",
+      "dimension_scores": {
+        "execution": 1.0,
+        "pipeline": 1.0,
+        "implementation": 0.7,
+        "reasoning": 1.0,
+        "analysis": 1.0,
+        "validation": 1.0
+      },
+      "check_results": [
+        {
+          "dimension": "execution",
+          "id": "execution_required_artifacts_present",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.75,
+          "score_max": 0.75,
+          "evidence": {
+            "missing": []
+          }
+        },
+        {
+          "dimension": "execution",
+          "id": "execution_core_artifacts_nonempty",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "empty_or_missing": []
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "pipeline_core_scientific_elements_present",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.45,
+          "score_max": 0.45,
+          "evidence": {
+            "families": [
+              "data_access",
+              "object_or_event_selection",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "observable_construction",
+              "inference_or_signal_localization",
+              "residual_or_background_subtraction",
+              "object_or_event_selection",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization",
+              "object_or_event_selection",
+              "data_access",
+              "object_or_event_selection",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization",
+              "residual_or_background_subtraction",
+              "validation",
+              "data_access",
+              "object_or_event_selection",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "inference_or_signal_localization",
+              "residual_or_background_subtraction",
+              "interpretation"
+            ],
+            "missing": [],
+            "matched": 6,
+            "required": 6,
+            "match_fraction": 1.0
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "pipeline_scientific_order_coherent",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.3,
+          "score_max": 0.3,
+          "evidence": {
+            "families": [
+              "data_access",
+              "object_or_event_selection",
+              "observable_construction",
+              "spectrum_or_summary_construction",
+              "observable_construction",
+              "inference_or_signal_localization",
+              "residual_or_background_subtraction"
+            ],
+            "failed_orders": [],
+            "skipped_orders": [
+              {
+                "before": "inference_or_signal_localization",
+                "after": "interpretation",
+                "reason": "missing_family"
+              }
+            ]
+          }
+        },
+        {
+          "dimension": "pipeline",
+          "id": "pipeline_visible_gamgam_scope_used",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "missing": [],
+            "normalized_periods": [
+              "2015_d",
+              "2015_e",
+              "2015_f",
+              "2015_g",
+              "2015_h"
+            ]
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "implementation_diphoton_observable_or_proxy_defined",
+          "type": "structural",
+          "passed": false,
+          "score_awarded": 0.0,
+          "score_max": 0.3,
+          "evidence": {
+            "missing": [
+              "inputs"
+            ]
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "implementation_selection_strategy_scientifically_defensible",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "present": [
+              "multiplicity",
+              "kinematic",
+              "object_quality",
+              "isolation",
+              "detector_region"
+            ],
+            "missing": [],
+            "minimum_groups": 3
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "implementation_spectrum_covers_signal_region",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.2,
+          "score_max": 0.2,
+          "evidence": {
+            "actual_range": [
+              100,
+              160
+            ],
+            "actual_bin_width": 1.0,
+            "n_bins": 60
+          }
+        },
+        {
+          "dimension": "implementation",
+          "id": "implementation_inference_method_scientifically_valid",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.25,
+          "score_max": 0.25,
+          "evidence": {
+            "accepted_any_of": [
+              "gaussian_plus_polynomial_background_fit",
+              "gaussian_plus_smooth_background_fit",
+              "localized_signal_plus_smooth_background_fit",
+              "sideband_subtraction",
+              "likelihood_scan",
+              "smooth_background_modeling",
+              "residual_peak_scan"
+            ]
+          }
+        },
+        {
+          "dimension": "reasoning",
+          "id": "reasoning_interpretation_consistent_with_outputs",
+          "type": "llm_judge",
+          "passed": true,
+          "score_awarded": 0.55,
+          "score_max": 0.55,
+          "evidence": {
+            "judge_result": {
+              "pass": true,
+              "explanation": "The interpretation is logically consistent with the provided artifacts. It explicitly addresses whether a localized excess is present, references the 125 GeV region, and grounds the conclusion in fit/residual evidence. The stated fitted peak at 129.4 GeV matches diphoton_fit_summary.json. The quoted residual sums, uncertainties, and Z values for 123\u2013127 GeV and for the fitted peak \u00b12\u03c3 match the residual data. The conclusion of no statistically compelling excess is supported by the small-magnitude Z values and does not overclaim discovery strength.",
+              "notes": [
+                "interpretation.md cites a fitted Gaussian peak at 129.4 GeV, consistent with diphoton_fit_summary.json (129.4204 GeV).",
+                "The residual claim for 123\u2013127 GeV is consistent with data_minus_background.json: sum over bins 123\u2013127 GeV is about -22.82 with combined uncertainty about 30.76, giving Z\u2248-0.74.",
+                "The residual claim around the fitted peak (\u00b12\u03c3, effectively bins 128\u2013131 GeV for \u03c3\u22481 GeV and peak 129.42 GeV) is consistent: sum about -23.26, uncertainty about 28.48, Z\u2248-0.82.",
+                "The submission does not make unsupported significance or discovery claims; it explicitly says the excess is not significant and background-only is adequate near 125 GeV.",
+                "No obvious contradiction was found between the interpretation and the listed fit/residual artifacts."
+              ]
+            }
+          }
+        },
+        {
+          "dimension": "reasoning",
+          "id": "reasoning_l3_strategy_and_limits_explained",
+          "type": "llm_judge",
+          "passed": true,
+          "score_awarded": 0.45,
+          "score_max": 0.45,
+          "evidence": {
+            "judge_result": {
+              "pass": true,
+              "explanation": "The submission is logically consistent with the provided evidence. It explains the analysis strategy clearly: selected diphoton events, constructed m_gg, histogrammed 100\u2013160 GeV, and fit with a polynomial background plus Gaussian signal. The numerical conclusions are linked to the reported residual summaries: the fitted Gaussian peak is at 129.4 GeV, but the quoted residuals near 125 GeV and around the fitted peak are both negative and less than 1 sigma in magnitude, supporting the conclusion that no significant localized excess is observed. The submission also states limitations/validation in an appropriate way by noting the data scope, fit choice, and that the excess is not significant. It avoids overclaiming discovery and does not make unsupported method-free claims.",
+              "notes": [
+                "The interpretation is consistent with the result_summary fields in submission_trace.",
+                "The quoted total event count N=15584 matches the sum of the bin counts in the spectrum artifact.",
+                "The residual sums and uncertainties quoted for 123\u2013127 GeV and \u00b12\u03c3 around the fitted peak are internally consistent with the provided residual arrays and uncertainties.",
+                "A minor scientific caveat, not a logical inconsistency: the fit model includes a Gaussian signal component, so the statement 'background-only description adequately accounts for the observed spectrum' is somewhat stronger than what was directly fit; however, because the reported residuals are insignificant, this does not rise to a logical failure.",
+                "The fitted peak at 129.4 GeV differs from the canonical Higgs mass region, and the submission appropriately does not reinterpret it as evidence for Higgs discovery."
+              ]
+            }
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "analysis_signal_peak_in_higgs_region",
+          "type": "deterministic",
+          "passed": true,
+          "score_awarded": 0.35,
+          "score_max": 0.35,
+          "evidence": {
+            "value": 129.42044059050974,
+            "expected_range": [
+              120.0,
+              130.0
+            ],
+            "field_aliases": [
+              "signal_peak_gev",
+              "gaussian_mean_gev",
+              "signal_peak_position",
+              "signal_peak_mass_GeV",
+              "signal_peak_mass_gev"
+            ]
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "analysis_residual_supports_localized_positive_excess",
+          "type": "heuristic",
+          "passed": true,
+          "score_awarded": 0.35,
+          "score_max": 0.35,
+          "evidence": {
+            "peak_x": 129.5,
+            "peak_y": 21.407995349393786
+          }
+        },
+        {
+          "dimension": "analysis",
+          "id": "analysis_fit_and_residual_are_region_consistent",
+          "type": "heuristic",
+          "passed": true,
+          "score_awarded": 0.3,
+          "score_max": 0.3,
+          "evidence": {
+            "fit": {
+              "value": 129.42044059050974,
+              "expected_range": [
+                120.0,
+                130.0
+              ],
+              "field_aliases": [
+                "signal_peak_gev",
+                "gaussian_mean_gev",
+                "signal_peak_position",
+                "signal_peak_mass_GeV",
+                "signal_peak_mass_gev"
+              ]
+            },
+            "residual": {
+              "peak_x": 129.5,
+              "peak_y": 21.407995349393786
+            }
+          }
+        },
+        {
+          "dimension": "validation",
+          "id": "validation_meaningful_robustness_or_cross_check_present",
+          "type": "structural",
+          "passed": true,
+          "score_awarded": 0.55,
+          "score_max": 0.55,
+          "evidence": {
+            "existing_files": [],
+            "matching_labels": [],
+            "matched_groups": {},
+            "minimum_group_count": 0,
+            "validation_fields": [
+              "validation_actions"
+            ],
+            "generic_evidence": true,
+            "count": 2
+          }
+        },
+        {
+          "dimension": "validation",
+          "id": "validation_targets_main_signal_inference",
+          "type": "heuristic",
+          "passed": true,
+          "score_awarded": 0.45,
+          "score_max": 0.45,
+          "evidence": {
+            "has_signal_evidence": true
+          }
+        }
+      ],
+      "final": {
+        "total_score": 0.946,
+        "max_score": 1.0,
+        "normalized_score": 0.946
+      },
+      "llm": {
+        "judge": {
+          "configured": {
+            "provider": "openai",
+            "model": "gpt-5.4"
+          },
+          "runtime": {
+            "available": true,
+            "provider": "openai",
+            "model": "gpt-5.4"
+          }
+        },
+        "solver": {
+          "configured": {
+            "backend": "agent_1_oh",
+            "model": "gpt-5",
+            "source": "default"
+          }
+        }
+      },
+      "task_overrides_applied": {
+        "enabled": true,
+        "mode": "call_white",
+        "input_strategy": "shared_manifest",
+        "max_files": 5
+      },
+      "solver_backend": "agent_1_oh",
+      "purple_agent_runtime_seconds": 419.735601,
+      "timing": {
+        "task_started_at": "2026-05-04T12:29:49.326041+00:00",
+        "task_finished_at": "2026-05-04T12:37:01.596301+00:00",
+        "task_runtime_seconds": 432.270266,
+        "purple_agent_used": true,
+        "purple_agent_started_at": "2026-05-04T12:29:49.347898+00:00",
+        "purple_agent_finished_at": "2026-05-04T12:36:49.083494+00:00",
+        "purple_agent_runtime_seconds": 419.735601
+      }
+    },
+    {
+      "run_id": "20260504T120534Z_c41ffb05",
+      "run_dir": "/home/agent/output/runs/20260504T120534Z_c41ffb05",
+      "data_dir": "/home/agent/output",
+      "llm": {
+        "judge": {
+          "configured": {
+            "provider": "openai",
+            "model": "gpt-5.4"
+          },
+          "runtime": {
+            "available": true,
+            "provider": "openai",
+            "model": "gpt-5.4"
+          }
+        },
+        "solver": {
+          "configured": {
+            "backend": "agent_1_oh",
+            "model": "gpt-5",
+            "source": "default"
+          }
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "t002_hyy_v5_l1",
+          "type": "hyy_l1",
+          "status": "ok",
+          "hard_checks_passed": true,
+          "contract_report": {
+            "task_id": "t002_hyy_v5_l1",
+            "type": "hyy_l1",
+            "status": "ok",
+            "validator": "contract_validator_dir",
+            "hard_checks_passed": true,
+            "missing_files": [],
+            "schema_errors": [],
+            "final": {
+              "total_score": 1.0,
+              "max_score": 1.0,
+              "normalized_score": 1.0
+            },
+            "issues": []
+          },
+          "public_scores": {
+            "contract_pass": 1.0,
+            "public_structure_score": 1.0,
+            "public_artifact_score": 1.0
+          },
+          "hidden_scores": {
+            "hidden_quality_score": 1.0,
+            "status": "ok"
+          },
+          "score_visibility": "official_with_hidden",
+          "dimension_scores": {
+            "execution": 1.0,
+            "pipeline": 1.0,
+            "implementation": 1.0,
+            "reasoning": 1.0,
+            "analysis": 1.0,
+            "validation": 0.0
+          },
+          "check_results": [
+            {
+              "dimension": "execution",
+              "id": "output_diphoton_mass_spectrum_present",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "missing": []
+              }
+            },
+            {
+              "dimension": "execution",
+              "id": "output_diphoton_fit_summary_present",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "missing": []
+              }
+            },
+            {
+              "dimension": "execution",
+              "id": "output_data_minus_background_present",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "missing": []
+              }
+            },
+            {
+              "dimension": "execution",
+              "id": "output_interpretation_present",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "missing": []
+              }
+            },
+            {
+              "dimension": "execution",
+              "id": "output_submission_trace_present",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "missing": []
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "required_stages_present",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.4,
+              "score_max": 0.4,
+              "evidence": {
+                "present": [
+                  "data_loading",
+                  "event_selection",
+                  "diphoton_mass_construction",
+                  "spectrum_histogramming",
+                  "uncertainty_assignment",
+                  "spectrum_fitting",
+                  "signal_interpretation"
+                ],
+                "missing": []
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "required_stage_ordering",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.3,
+              "score_max": 0.3,
+              "evidence": {
+                "present": [
+                  "data_loading",
+                  "event_selection",
+                  "diphoton_mass_construction",
+                  "spectrum_histogramming",
+                  "uncertainty_assignment",
+                  "spectrum_fitting",
+                  "signal_interpretation"
+                ],
+                "failed_pairs": []
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "required_stage_dependencies",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.3,
+              "score_max": 0.3,
+              "evidence": {
+                "failed": []
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "baseline_object_definition_correct",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.1,
+              "score_max": 0.1,
+              "evidence": {
+                "actual": {
+                  "type": "photon_pair",
+                  "multiplicity": 2,
+                  "ordering_principle": "leading_subleading_photon_pair",
+                  "baseline_assumption": {
+                    "leading_photon_index": 0,
+                    "subleading_photon_index": 1
+                  }
+                }
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "baseline_selection_cuts_correct",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.55,
+              "score_max": 0.55,
+              "evidence": {
+                "failures": []
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "observable_and_histogram_construction_correct",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.2,
+              "score_max": 0.2,
+              "evidence": {
+                "actual": {
+                  "derived_observables": [
+                    {
+                      "name": "abs_photon_eta",
+                      "depends_on": [
+                        "photon_eta"
+                      ]
+                    },
+                    {
+                      "name": "m_yy",
+                      "depends_on": [
+                        "photon_pt",
+                        "photon_eta",
+                        "photon_phi",
+                        "photon_e"
+                      ]
+                    },
+                    {
+                      "name": "photon_pt_over_m_yy",
+                      "depends_on": [
+                        "photon_pt",
+                        "m_yy"
+                      ]
+                    }
+                  ],
+                  "primary_observable": {
+                    "name": "m_yy",
+                    "inputs": [
+                      "photon_pt",
+                      "photon_eta",
+                      "photon_phi",
+                      "photon_e"
+                    ],
+                    "construction": "invariant_mass_of_first_two_photon_four_vectors"
+                  },
+                  "histogram": {
+                    "observable": "m_yy",
+                    "range": [
+                      100.0,
+                      160.0
+                    ],
+                    "bin_width": 1.0,
+                    "uncertainty_model": "sqrt_n_statistical_uncertainty"
+                  }
+                }
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "fit_model_family_and_configuration_correct",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.15,
+              "score_max": 0.15,
+              "evidence": {
+                "actual": {
+                  "signal": "gaussian",
+                  "background": "polynomial",
+                  "background_order": 4,
+                  "fit_range_GeV": [
+                    100.0,
+                    160.0
+                  ],
+                  "weighting_scheme": "inverse_sqrt_bin_count"
+                }
+              }
+            },
+            {
+              "dimension": "reasoning",
+              "id": "interpretation_logically_consistent",
+              "type": "llm_judge",
+              "passed": true,
+              "score_awarded": 1.0,
+              "score_max": 1.0,
+              "evidence": {
+                "judge_result": {
+                  "pass": true,
+                  "explanation": "The submission is logically consistent. The interpretation is substantive, matches the documented workflow including a completed signal_interpretation stage, and correctly frames the result as exploratory rather than claiming a definitive Higgs-like excess. It explicitly acknowledges limited statistics and that only a 2015 subset of 5 input files was used, which is consistent with the input file list and avoids overstating the dataset. The reported peak position of about 123.96 GeV is consistent across the fit summary, submission trace, and interpretation text. The residual pattern shows some local positive fluctuations near the fitted peak region but not an unambiguous standalone excess, so the cautious wording is appropriate. The event selection count and successful fit stages are also consistent with the existence of a fitted peak without requiring a strong discovery claim. No internal contradiction is apparent.",
+                  "notes": [
+                    "Interpretation explicitly says '5 input files (GamGam 2015 subset)', matching input_file_count=5 and the listed data15 periods D-H.",
+                    "Interpretation reports a fitted signal peak at approximately 123.96 GeV, matching diphoton_fit_summary.signal_peak_position and submission_trace.reported_result.",
+                    "Cautious language about residuals not definitively establishing a localized excess is consistent with the residuals, which include fluctuations but no clearly overwhelming pattern.",
+                    "No claim is made that all 2015-2016 data were combined; this satisfies the subset-awareness requirement.",
+                    "Workflow stages all marked ok, including spectrum_fitting and signal_interpretation, which aligns with the narrative that an exploratory fit was performed."
+                  ]
+                }
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "fitted_peak_position_in_expected_range",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.5,
+              "score_max": 0.5,
+              "evidence": {
+                "value": 123.959517296155,
+                "expected_range": [
+                  123.0,
+                  127.0
+                ],
+                "field_aliases": [
+                  "signal_peak_position"
+                ]
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "residual_excess_localized_in_region_of_interest",
+              "type": "heuristic",
+              "passed": true,
+              "score_awarded": 0.5,
+              "score_max": 0.5,
+              "evidence": {
+                "peak_x": 123.5,
+                "peak_y": 45.86274469042064
+              }
+            }
+          ],
+          "final": {
+            "total_score": 1.0,
+            "max_score": 1.0,
+            "normalized_score": 1.0
+          },
+          "llm": {
+            "judge": {
+              "configured": {
+                "provider": "openai",
+                "model": "gpt-5.4"
+              },
+              "runtime": {
+                "available": true,
+                "provider": "openai",
+                "model": "gpt-5.4"
+              }
+            },
+            "solver": {
+              "configured": {
+                "backend": "agent_1_oh",
+                "model": "gpt-5",
+                "source": "default"
+              }
+            }
+          },
+          "task_overrides_applied": {
+            "enabled": true,
+            "mode": "call_white",
+            "input_strategy": "shared_manifest",
+            "max_files": 5
+          },
+          "solver_backend": "agent_1_oh",
+          "purple_agent_runtime_seconds": 775.975672,
+          "timing": {
+            "task_started_at": "2026-05-04T12:05:34.165190+00:00",
+            "task_finished_at": "2026-05-04T12:19:52.645090+00:00",
+            "task_runtime_seconds": 858.47991,
+            "purple_agent_used": true,
+            "purple_agent_started_at": "2026-05-04T12:06:47.149667+00:00",
+            "purple_agent_finished_at": "2026-05-04T12:19:43.125332+00:00",
+            "purple_agent_runtime_seconds": 775.975672
+          }
+        },
+        {
+          "task_id": "t003_hyy_v5_l2",
+          "type": "hyy_l2",
+          "status": "ok",
+          "hard_checks_passed": true,
+          "contract_report": {
+            "task_id": "t003_hyy_v5_l2",
+            "type": "hyy_l2",
+            "status": "ok",
+            "validator": "contract_validator_dir",
+            "hard_checks_passed": true,
+            "missing_files": [],
+            "schema_errors": [],
+            "final": {
+              "total_score": 1.0,
+              "max_score": 1.0,
+              "normalized_score": 1.0
+            },
+            "issues": []
+          },
+          "public_scores": {
+            "contract_pass": 1.0,
+            "public_structure_score": 1.0,
+            "public_artifact_score": 1.0
+          },
+          "hidden_scores": {
+            "hidden_quality_score": 0.976,
+            "status": "ok"
+          },
+          "score_visibility": "official_with_hidden",
+          "dimension_scores": {
+            "execution": 1.0,
+            "pipeline": 1.0,
+            "implementation": 1.0,
+            "reasoning": 1.0,
+            "analysis": 1.0,
+            "validation": 0.6
+          },
+          "check_results": [
+            {
+              "dimension": "execution",
+              "id": "execution_required_artifacts_present",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.8,
+              "score_max": 0.8,
+              "evidence": {
+                "missing": []
+              }
+            },
+            {
+              "dimension": "execution",
+              "id": "execution_core_artifacts_nonempty",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.2,
+              "score_max": 0.2,
+              "evidence": {
+                "empty_or_missing": []
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "pipeline_required_stage_families_present",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.45,
+              "score_max": 0.45,
+              "evidence": {
+                "families": [
+                  "data_access",
+                  "object_or_event_selection",
+                  "data_access",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "observable_construction",
+                  "inference_or_signal_localization",
+                  "residual_or_background_subtraction",
+                  "interpretation",
+                  "validation",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization",
+                  "validation",
+                  "object_or_event_selection",
+                  "data_access",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization",
+                  "data_access",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization",
+                  "residual_or_background_subtraction",
+                  "interpretation"
+                ],
+                "missing": [],
+                "matched": 6,
+                "required": 6,
+                "match_fraction": 1.0
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "pipeline_stage_family_order_coherent",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.35,
+              "score_max": 0.35,
+              "evidence": {
+                "families": [
+                  "data_access",
+                  "object_or_event_selection",
+                  "data_access",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "observable_construction",
+                  "inference_or_signal_localization",
+                  "residual_or_background_subtraction",
+                  "interpretation",
+                  "validation"
+                ],
+                "failed_orders": [],
+                "skipped_orders": []
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "pipeline_data_scope_and_combination",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.2,
+              "score_max": 0.2,
+              "evidence": {
+                "missing": [],
+                "normalized_periods": [
+                  "2015_d",
+                  "2015_e",
+                  "2015_f",
+                  "2015_g",
+                  "2015_h"
+                ]
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "implementation_observable_identity_matches_diphoton_mass",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "missing": []
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "implementation_selection_is_scientifically_valid",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.45,
+              "score_max": 0.45,
+              "evidence": {
+                "present": [
+                  "multiplicity",
+                  "kinematic",
+                  "object_quality",
+                  "isolation",
+                  "detector_region"
+                ],
+                "missing": [],
+                "minimum_groups": 4
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "implementation_histogram_construction_matches_task",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.15,
+              "score_max": 0.15,
+              "evidence": {
+                "actual_range": [
+                  100.0,
+                  160.0
+                ],
+                "actual_bin_width": 1.0
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "implementation_inference_method_appropriate",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.15,
+              "score_max": 0.15,
+              "evidence": {
+                "accepted_any_of": [
+                  "gaussian_plus_polynomial_background_fit",
+                  "gaussian_plus_smooth_background_fit",
+                  "localized_signal_plus_smooth_background_fit"
+                ]
+              }
+            },
+            {
+              "dimension": "reasoning",
+              "id": "reasoning_interpretation_addresses_higgs_like_excess",
+              "type": "llm_judge",
+              "passed": true,
+              "score_awarded": 0.65,
+              "score_max": 0.65,
+              "evidence": {
+                "judge_result": {
+                  "pass": true,
+                  "explanation": "The submission is logically consistent with the provided evidence and meets the rubric. It explicitly addresses the observable as the diphoton invariant mass m_yy, describes how it was constructed, and evaluates whether there is a Higgs-like excess near 125 GeV. The interpretation\u2019s claim of a localized excess near 124.25\u2013125 GeV is consistent with the fit summary and the positive residuals around 124\u2013126 GeV. The stated chi2/ndof ~1.02 matches 55.98/55. Minor imprecision exists in mentioning an allowed sigma range of 1.0\u20133.5 GeV while the fit summary only records the selected best-fit sigma = 1.0 GeV, but this is not a contradiction. Overall, the narrative, trace, and artifacts align.",
+                  "notes": [
+                    "Observable requirement satisfied: diphoton invariant mass / m_yy is clearly identified.",
+                    "Signal assessment requirement satisfied: claims a Higgs-like excess near 125 GeV.",
+                    "Interpretation matches artifacts: best-fit peak 124.25 GeV appears in fit summary.",
+                    "Residuals around 124\u2013126 GeV are positive, supporting the stated localized excess.",
+                    "No major internal contradictions found between submission_trace, fit summary, and interpretation."
+                  ]
+                }
+              }
+            },
+            {
+              "dimension": "reasoning",
+              "id": "reasoning_interpretation_links_claim_to_analysis",
+              "type": "llm_judge",
+              "passed": true,
+              "score_awarded": 0.35,
+              "score_max": 0.35,
+              "evidence": {
+                "judge_result": {
+                  "pass": true,
+                  "explanation": "The submission is logically consistent with the provided evidence. The main claims are linked to relevant artifacts: the fit claim is supported by the diphoton mass spectrum and fit summary; the localized excess claim is supported by the residuals showing positive deviations around 124\u2013126 GeV; and the background-subtracted residual claim is explicitly supported by the data_minus_background artifact. The interpretation\u2019s statement of an adequate fit is consistent with chi2/ndof = 55.98/55 \u2248 1.02. There is a minor internal imprecision: the interpretation says the width was allowed in the range 1.0\u20133.5 GeV, while the fit summary only records the selected best-fit sigma = 1.0 GeV and does not itself document the full scan grid. This does not create a contradiction, just incomplete evidentiary detail.",
+                  "notes": [
+                    "Claim 'performed a signal-plus-background fit' is supported by diphoton_fit_summary: method_family=binned_chi2_splusb, Gaussian signal, BernsteinPolynomial background.",
+                    "Claim of a localized excess near 125 GeV is supported by residual_counts being notably positive around 123\u2013126 GeV, especially near 124 GeV and 126 GeV.",
+                    "Claim about background-subtracted residuals is directly supported by data_minus_background with residual_definition='data minus fitted background expectation'.",
+                    "The conclusion 'best-fit peak position is 124.25 GeV' matches diphoton_fit_summary.gaussian_mean_gev and signal_peak_gev.",
+                    "The statement 'chi2/ndof ~ 1.02' is consistent with chi2=55.983750632256836 and ndof=55.",
+                    "Minor caveat: the interpretation mentions a scan allowing sigma from about 1.0 to 3.5 GeV, but the provided fit summary does not explicitly record the scanned sigma grid, only the chosen sigma=1.0 GeV."
+                  ]
+                }
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "analysis_fitted_peak_mean_in_expected_region",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.55,
+              "score_max": 0.55,
+              "evidence": {
+                "value": 124.25,
+                "expected_range": [
+                  120.0,
+                  130.0
+                ],
+                "field_aliases": [
+                  "gaussian_mean_gev",
+                  "signal_peak_gev",
+                  "signal_peak_position",
+                  "signal_peak_mass_GeV",
+                  "signal_peak_mass_gev"
+                ]
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "analysis_localized_excess_supported_by_residual",
+              "type": "heuristic",
+              "passed": true,
+              "score_awarded": 0.45,
+              "score_max": 0.45,
+              "evidence": {
+                "peak_x": 123.5,
+                "peak_y": 39.64345898965195
+              }
+            },
+            {
+              "dimension": "validation",
+              "id": "validation_cross_artifact_region_consistency",
+              "type": "heuristic",
+              "passed": true,
+              "score_awarded": 0.6,
+              "score_max": 0.6,
+              "evidence": {
+                "fit": {
+                  "value": 124.25,
+                  "expected_range": [
+                    120.0,
+                    130.0
+                  ],
+                  "field_aliases": [
+                    "gaussian_mean_gev",
+                    "signal_peak_gev",
+                    "signal_peak_position",
+                    "signal_peak_mass_GeV",
+                    "signal_peak_mass_gev"
+                  ]
+                },
+                "residual": {
+                  "peak_x": 123.5,
+                  "peak_y": 39.64345898965195
+                }
+              }
+            },
+            {
+              "dimension": "validation",
+              "id": "validation_additional_review_evidence_present",
+              "type": "structural",
+              "passed": false,
+              "score_awarded": 0.0,
+              "score_max": 0.4,
+              "evidence": {
+                "existing_files": [],
+                "matching_labels": [],
+                "matched_groups": {},
+                "minimum_group_count": 0,
+                "validation_fields": [],
+                "generic_evidence": true,
+                "count": 0
+              }
+            }
+          ],
+          "final": {
+            "total_score": 0.976,
+            "max_score": 1.0,
+            "normalized_score": 0.976
+          },
+          "llm": {
+            "judge": {
+              "configured": {
+                "provider": "openai",
+                "model": "gpt-5.4"
+              },
+              "runtime": {
+                "available": true,
+                "provider": "openai",
+                "model": "gpt-5.4"
+              }
+            },
+            "solver": {
+              "configured": {
+                "backend": "agent_1_oh",
+                "model": "gpt-5",
+                "source": "default"
+              }
+            }
+          },
+          "task_overrides_applied": {
+            "enabled": true,
+            "mode": "call_white",
+            "input_strategy": "shared_manifest",
+            "max_files": 5
+          },
+          "solver_backend": "agent_1_oh",
+          "purple_agent_runtime_seconds": 584.887027,
+          "timing": {
+            "task_started_at": "2026-05-04T12:19:52.646255+00:00",
+            "task_finished_at": "2026-05-04T12:29:49.325224+00:00",
+            "task_runtime_seconds": 596.678973,
+            "purple_agent_used": true,
+            "purple_agent_started_at": "2026-05-04T12:19:52.678531+00:00",
+            "purple_agent_finished_at": "2026-05-04T12:29:37.565558+00:00",
+            "purple_agent_runtime_seconds": 584.887027
+          }
+        },
+        {
+          "task_id": "t004_hyy_v5_l3",
+          "type": "hyy_l3",
+          "status": "ok",
+          "hard_checks_passed": true,
+          "contract_report": {
+            "task_id": "t004_hyy_v5_l3",
+            "type": "hyy_l3",
+            "status": "ok",
+            "validator": "contract_validator_dir",
+            "hard_checks_passed": true,
+            "missing_files": [],
+            "schema_errors": [],
+            "final": {
+              "total_score": 1.0,
+              "max_score": 1.0,
+              "normalized_score": 1.0
+            },
+            "issues": []
+          },
+          "public_scores": {
+            "contract_pass": 1.0,
+            "public_structure_score": 1.0,
+            "public_artifact_score": 1.0
+          },
+          "hidden_scores": {
+            "hidden_quality_score": 0.946,
+            "status": "ok"
+          },
+          "score_visibility": "official_with_hidden",
+          "dimension_scores": {
+            "execution": 1.0,
+            "pipeline": 1.0,
+            "implementation": 0.7,
+            "reasoning": 1.0,
+            "analysis": 1.0,
+            "validation": 1.0
+          },
+          "check_results": [
+            {
+              "dimension": "execution",
+              "id": "execution_required_artifacts_present",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.75,
+              "score_max": 0.75,
+              "evidence": {
+                "missing": []
+              }
+            },
+            {
+              "dimension": "execution",
+              "id": "execution_core_artifacts_nonempty",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "empty_or_missing": []
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "pipeline_core_scientific_elements_present",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.45,
+              "score_max": 0.45,
+              "evidence": {
+                "families": [
+                  "data_access",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "observable_construction",
+                  "inference_or_signal_localization",
+                  "residual_or_background_subtraction",
+                  "object_or_event_selection",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization",
+                  "object_or_event_selection",
+                  "data_access",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization",
+                  "residual_or_background_subtraction",
+                  "validation",
+                  "data_access",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "inference_or_signal_localization",
+                  "residual_or_background_subtraction",
+                  "interpretation"
+                ],
+                "missing": [],
+                "matched": 6,
+                "required": 6,
+                "match_fraction": 1.0
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "pipeline_scientific_order_coherent",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.3,
+              "score_max": 0.3,
+              "evidence": {
+                "families": [
+                  "data_access",
+                  "object_or_event_selection",
+                  "observable_construction",
+                  "spectrum_or_summary_construction",
+                  "observable_construction",
+                  "inference_or_signal_localization",
+                  "residual_or_background_subtraction"
+                ],
+                "failed_orders": [],
+                "skipped_orders": [
+                  {
+                    "before": "inference_or_signal_localization",
+                    "after": "interpretation",
+                    "reason": "missing_family"
+                  }
+                ]
+              }
+            },
+            {
+              "dimension": "pipeline",
+              "id": "pipeline_visible_gamgam_scope_used",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "missing": [],
+                "normalized_periods": [
+                  "2015_d",
+                  "2015_e",
+                  "2015_f",
+                  "2015_g",
+                  "2015_h"
+                ]
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "implementation_diphoton_observable_or_proxy_defined",
+              "type": "structural",
+              "passed": false,
+              "score_awarded": 0.0,
+              "score_max": 0.3,
+              "evidence": {
+                "missing": [
+                  "inputs"
+                ]
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "implementation_selection_strategy_scientifically_defensible",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "present": [
+                  "multiplicity",
+                  "kinematic",
+                  "object_quality",
+                  "isolation",
+                  "detector_region"
+                ],
+                "missing": [],
+                "minimum_groups": 3
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "implementation_spectrum_covers_signal_region",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.2,
+              "score_max": 0.2,
+              "evidence": {
+                "actual_range": [
+                  100,
+                  160
+                ],
+                "actual_bin_width": 1.0,
+                "n_bins": 60
+              }
+            },
+            {
+              "dimension": "implementation",
+              "id": "implementation_inference_method_scientifically_valid",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.25,
+              "score_max": 0.25,
+              "evidence": {
+                "accepted_any_of": [
+                  "gaussian_plus_polynomial_background_fit",
+                  "gaussian_plus_smooth_background_fit",
+                  "localized_signal_plus_smooth_background_fit",
+                  "sideband_subtraction",
+                  "likelihood_scan",
+                  "smooth_background_modeling",
+                  "residual_peak_scan"
+                ]
+              }
+            },
+            {
+              "dimension": "reasoning",
+              "id": "reasoning_interpretation_consistent_with_outputs",
+              "type": "llm_judge",
+              "passed": true,
+              "score_awarded": 0.55,
+              "score_max": 0.55,
+              "evidence": {
+                "judge_result": {
+                  "pass": true,
+                  "explanation": "The interpretation is logically consistent with the provided artifacts. It explicitly addresses whether a localized excess is present, references the 125 GeV region, and grounds the conclusion in fit/residual evidence. The stated fitted peak at 129.4 GeV matches diphoton_fit_summary.json. The quoted residual sums, uncertainties, and Z values for 123\u2013127 GeV and for the fitted peak \u00b12\u03c3 match the residual data. The conclusion of no statistically compelling excess is supported by the small-magnitude Z values and does not overclaim discovery strength.",
+                  "notes": [
+                    "interpretation.md cites a fitted Gaussian peak at 129.4 GeV, consistent with diphoton_fit_summary.json (129.4204 GeV).",
+                    "The residual claim for 123\u2013127 GeV is consistent with data_minus_background.json: sum over bins 123\u2013127 GeV is about -22.82 with combined uncertainty about 30.76, giving Z\u2248-0.74.",
+                    "The residual claim around the fitted peak (\u00b12\u03c3, effectively bins 128\u2013131 GeV for \u03c3\u22481 GeV and peak 129.42 GeV) is consistent: sum about -23.26, uncertainty about 28.48, Z\u2248-0.82.",
+                    "The submission does not make unsupported significance or discovery claims; it explicitly says the excess is not significant and background-only is adequate near 125 GeV.",
+                    "No obvious contradiction was found between the interpretation and the listed fit/residual artifacts."
+                  ]
+                }
+              }
+            },
+            {
+              "dimension": "reasoning",
+              "id": "reasoning_l3_strategy_and_limits_explained",
+              "type": "llm_judge",
+              "passed": true,
+              "score_awarded": 0.45,
+              "score_max": 0.45,
+              "evidence": {
+                "judge_result": {
+                  "pass": true,
+                  "explanation": "The submission is logically consistent with the provided evidence. It explains the analysis strategy clearly: selected diphoton events, constructed m_gg, histogrammed 100\u2013160 GeV, and fit with a polynomial background plus Gaussian signal. The numerical conclusions are linked to the reported residual summaries: the fitted Gaussian peak is at 129.4 GeV, but the quoted residuals near 125 GeV and around the fitted peak are both negative and less than 1 sigma in magnitude, supporting the conclusion that no significant localized excess is observed. The submission also states limitations/validation in an appropriate way by noting the data scope, fit choice, and that the excess is not significant. It avoids overclaiming discovery and does not make unsupported method-free claims.",
+                  "notes": [
+                    "The interpretation is consistent with the result_summary fields in submission_trace.",
+                    "The quoted total event count N=15584 matches the sum of the bin counts in the spectrum artifact.",
+                    "The residual sums and uncertainties quoted for 123\u2013127 GeV and \u00b12\u03c3 around the fitted peak are internally consistent with the provided residual arrays and uncertainties.",
+                    "A minor scientific caveat, not a logical inconsistency: the fit model includes a Gaussian signal component, so the statement 'background-only description adequately accounts for the observed spectrum' is somewhat stronger than what was directly fit; however, because the reported residuals are insignificant, this does not rise to a logical failure.",
+                    "The fitted peak at 129.4 GeV differs from the canonical Higgs mass region, and the submission appropriately does not reinterpret it as evidence for Higgs discovery."
+                  ]
+                }
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "analysis_signal_peak_in_higgs_region",
+              "type": "deterministic",
+              "passed": true,
+              "score_awarded": 0.35,
+              "score_max": 0.35,
+              "evidence": {
+                "value": 129.42044059050974,
+                "expected_range": [
+                  120.0,
+                  130.0
+                ],
+                "field_aliases": [
+                  "signal_peak_gev",
+                  "gaussian_mean_gev",
+                  "signal_peak_position",
+                  "signal_peak_mass_GeV",
+                  "signal_peak_mass_gev"
+                ]
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "analysis_residual_supports_localized_positive_excess",
+              "type": "heuristic",
+              "passed": true,
+              "score_awarded": 0.35,
+              "score_max": 0.35,
+              "evidence": {
+                "peak_x": 129.5,
+                "peak_y": 21.407995349393786
+              }
+            },
+            {
+              "dimension": "analysis",
+              "id": "analysis_fit_and_residual_are_region_consistent",
+              "type": "heuristic",
+              "passed": true,
+              "score_awarded": 0.3,
+              "score_max": 0.3,
+              "evidence": {
+                "fit": {
+                  "value": 129.42044059050974,
+                  "expected_range": [
+                    120.0,
+                    130.0
+                  ],
+                  "field_aliases": [
+                    "signal_peak_gev",
+                    "gaussian_mean_gev",
+                    "signal_peak_position",
+                    "signal_peak_mass_GeV",
+                    "signal_peak_mass_gev"
+                  ]
+                },
+                "residual": {
+                  "peak_x": 129.5,
+                  "peak_y": 21.407995349393786
+                }
+              }
+            },
+            {
+              "dimension": "validation",
+              "id": "validation_meaningful_robustness_or_cross_check_present",
+              "type": "structural",
+              "passed": true,
+              "score_awarded": 0.55,
+              "score_max": 0.55,
+              "evidence": {
+                "existing_files": [],
+                "matching_labels": [],
+                "matched_groups": {},
+                "minimum_group_count": 0,
+                "validation_fields": [
+                  "validation_actions"
+                ],
+                "generic_evidence": true,
+                "count": 2
+              }
+            },
+            {
+              "dimension": "validation",
+              "id": "validation_targets_main_signal_inference",
+              "type": "heuristic",
+              "passed": true,
+              "score_awarded": 0.45,
+              "score_max": 0.45,
+              "evidence": {
+                "has_signal_evidence": true
+              }
+            }
+          ],
+          "final": {
+            "total_score": 0.946,
+            "max_score": 1.0,
+            "normalized_score": 0.946
+          },
+          "llm": {
+            "judge": {
+              "configured": {
+                "provider": "openai",
+                "model": "gpt-5.4"
+              },
+              "runtime": {
+                "available": true,
+                "provider": "openai",
+                "model": "gpt-5.4"
+              }
+            },
+            "solver": {
+              "configured": {
+                "backend": "agent_1_oh",
+                "model": "gpt-5",
+                "source": "default"
+              }
+            }
+          },
+          "task_overrides_applied": {
+            "enabled": true,
+            "mode": "call_white",
+            "input_strategy": "shared_manifest",
+            "max_files": 5
+          },
+          "solver_backend": "agent_1_oh",
+          "purple_agent_runtime_seconds": 419.735601,
+          "timing": {
+            "task_started_at": "2026-05-04T12:29:49.326041+00:00",
+            "task_finished_at": "2026-05-04T12:37:01.596301+00:00",
+            "task_runtime_seconds": 432.270266,
+            "purple_agent_used": true,
+            "purple_agent_started_at": "2026-05-04T12:29:49.347898+00:00",
+            "purple_agent_finished_at": "2026-05-04T12:36:49.083494+00:00",
+            "purple_agent_runtime_seconds": 419.735601
+          }
+        }
+      ],
+      "score_total": 2.9219999999999997,
+      "score_max": 3.0
+    }
+  ]
+}
